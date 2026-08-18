@@ -12,6 +12,11 @@ dist
 dist-ssr
 *.local
 
+# Ortam degiskenleri - ASLA commit edilmemeli
+.env
+.env.*
+!.env.example
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
